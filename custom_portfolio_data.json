@@ -1,0 +1,588 @@
+{
+  "core_expertise": [
+    {
+      "id": 1,
+      "name": "Python",
+      "icon": "/assets/icons/skill_1_icon.png",
+      "color": "#3776ab",
+      "bgImage": "/assets/icons/skill_1_bg.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning",
+      "icon": "/assets/icons/skill_2_icon.png",
+      "color": "#ff6f00",
+      "bgImage": "/assets/icons/skill_2_bg.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Deep Learning",
+      "icon": "/assets/icons/skill_3_icon.jpg",
+      "color": "#e91e63",
+      "bgImage": "/assets/icons/skill_3_bg_saNyOTJ.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Django",
+      "icon": "/assets/icons/skill_4_icon.png",
+      "color": "#092e20",
+      "bgImage": "/assets/icons/skill_4_bg.jpg"
+    },
+    {
+      "id": 5,
+      "name": "SQL",
+      "icon": "/assets/icons/skill_5_icon.png",
+      "color": "#4479a1",
+      "bgImage": "/assets/icons/skill_5_bg.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Cisco Packet Tracer",
+      "icon": "/assets/icons/skill_6_icon.png",
+      "color": "#1ba0d7",
+      "bgImage": "/assets/icons/skill_6_bg.png"
+    },
+    {
+      "id": 1767284550308,
+      "name": "NetSim",
+      "icon": "/assets/icons/skill_1767284550308_icon.png",
+      "color": "#8b5cf6",
+      "bgImage": "/assets/icons/skill_1767284550308_bg.png"
+    }
+  ],
+  "key_concepts": [
+    "OOP",
+    "Data Structures",
+    "Algorithms",
+    "REST API",
+    "Database Design",
+    "NoSQL"
+  ],
+  "home_content": {
+    "greeting": "Hi, I'm",
+    "name": "Ratan Kumar Majhi",
+    "title": "Python & Django Developer | ML & NLP Engineer | Data Analysis & Visualization Specialist",
+    "email": "ratanmajhi1203@gmail.com",
+    "phone": "+91-7477431203",
+    "nameGradient": "from-purple-500 via-pink-500 to-blue-500",
+    "greetingColor": "text-purple-400",
+    "greetingSize": "text-lg md:text-xl",
+    "nameSize": "text-5xl md:text-7xl",
+    "titleColor": "text-gray-300",
+    "titleSize": "text-xl md:text-2xl",
+    "coreExpertiseHeading": {
+      "text": "Core Expertise",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-purple-400 via-pink-400 to-blue-400",
+      "glow": false
+    },
+    "githubButton": {
+      "text": "GitHub",
+      "link": "https://github.com/ratankumar03",
+      "style": "secondary",
+      "gradient": "from-gray-700 to-gray-900",
+      "textColor": "text-white",
+      "borderColor": "border-gray-600",
+      "hoverEffect": "hover:bg-gray-700",
+      "glow": true
+    },
+    "profile": {
+      "image": "/assets/{images,icons}/ratan_old.jpg",
+      "size": 320,
+      "borderRadius": 9999,
+      "borderWidth": 4,
+      "borderColor": "#8b5cf6",
+      "glow": true,
+      "orbitIcons": [
+        {
+          "id": 1,
+          "src": "/assets/icons/Python.png",
+          "ring": 1,
+          "speed": "medium",
+          "delay": -4,
+          "size": 26
+        },
+        {
+          "id": 2,
+          "src": "/assets/icons/Django.png",
+          "ring": 1,
+          "speed": "fast",
+          "delay": -8,
+          "size": 26
+        },
+        {
+          "id": 3,
+          "src": "/assets/icons/Machine_Learning.png",
+          "ring": 1,
+          "speed": "slow",
+          "delay": -12,
+          "size": 26
+        },
+        {
+          "id": 4,
+          "src": "/assets/icons/Deep_Learning.png",
+          "ring": 2,
+          "speed": "fast",
+          "delay": -2,
+          "size": 26
+        },
+        {
+          "id": 5,
+          "src": "/assets/icons/sql.png",
+          "ring": 2,
+          "speed": "medium",
+          "delay": -6,
+          "size": 26
+        },
+        {
+          "id": 6,
+          "src": "/assets/icons/Java.png",
+          "ring": 2,
+          "speed": "slow",
+          "delay": -10,
+          "size": 26
+        },
+        {
+          "id": 7,
+          "src": "/assets/icons/css.png",
+          "ring": 2,
+          "speed": "fast",
+          "delay": -14,
+          "size": 26
+        },
+        {
+          "id": 8,
+          "src": "/assets/icons/Power BI.png",
+          "ring": 3,
+          "speed": "medium",
+          "delay": -3,
+          "size": 26
+        },
+        {
+          "id": 9,
+          "src": "/assets/icons/Excel.png",
+          "ring": 3,
+          "speed": "fast",
+          "delay": -7,
+          "size": 26
+        },
+        {
+          "id": 10,
+          "src": "/assets/icons/Cisco_Packet_Tracer.png",
+          "ring": 3,
+          "speed": "slow",
+          "delay": -11,
+          "size": 26
+        },
+        {
+          "id": 1767339876965,
+          "src": "/assets/icons/orbit_1379f96992e14de7990a66ecf517fef7.png",
+          "ring": 1,
+          "speed": "slow",
+          "delay": -9,
+          "size": 24
+        }
+      ]
+    }
+  },
+  "about_content": {
+    "pageTitle": {
+      "text": "About Me",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-blue-400 via-cyan-400 to-blue-500",
+      "glow": false
+    },
+    "profileSummary": {
+      "heading": "Profile Summary",
+      "headingColor": "text-blue-400",
+      "headingSize": "text-2xl",
+      "content": "Python and Django developer with hands-on experience in data cleaning, analysis, and automation using Python, SQL, and NoSQL. Builds full-stack applications with Django, MongoDB, REST APIs, and interactive UI including Plotly dashboards for real-time insights. Developed projects in stock analytics, intrusion detection, secure fund transfers, and healthcare prediction. Applies Machine Learning, Deep Learning, and NLP techniques with Pandas, NumPy, Scikit-learn, and TensorFlow. Utilizes Power BI, Excel, and R Studio for reporting, data visualization, and exploratory analysis. Passionate about transforming messy datasets into clear, actionable insights and production-ready features. Open to roles in data analytics, ML engineering, and backend development.",
+      "textColor": "text-gray-300",
+      "textSize": "text-base",
+      "cardEffect": "hover-neon-blue",
+      "textAlign": "text-justify"
+    },
+    "location": {
+      "heading": "Location",
+      "headingColor": "text-purple-400",
+      "headingSize": "text-2xl",
+      "cardEffect": "hover-neon-purple",
+      "data": {
+        "village": "Purunda",
+        "post": "Negua",
+        "police_station": "Egra",
+        "district": "Purba Medinipur",
+        "state": "West Bengal",
+        "country": "India",
+        "pin": "721448"
+      }
+    },
+    "getInTouch": {
+      "heading": "Get In Touch",
+      "headingColor": "text-blue-400",
+      "headingSize": "text-2xl",
+      "cardEffect": "hover-neon-blue"
+    },
+    "resume": {
+      "heading": "My Resume",
+      "headingColor": "text-purple-400",
+      "headingSize": "text-2xl",
+      "description": "Download my professional resume to learn more about my skills, experience, and achievements.",
+      "downloadButtonText": "Download Resume",
+      "viewButtonText": "View Resume",
+      "resumeUrl": "/assets/resume_cv/Ratan Kumar Majhi(Resume).pdf",
+      "cardEffect": "hover-neon-purple"
+    },
+    "findMeHere": {
+      "heading": "Find Me Here",
+      "headingColor": "text-purple-400",
+      "headingSize": "text-2xl",
+      "mapUrl": "",
+      "cardEffect": "hover-neon-purple"
+    }
+  },
+  "experience_content": {
+    "pageTitle": {
+      "text": "Professional Experience",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-purple-400 via-pink-400 to-purple-600",
+      "glow": false
+    },
+    "experiences": [],
+    "keyResponsibilitiesHeading": {
+      "text": "Key Responsibilities:",
+      "fontSize": "text-lg",
+      "color": "text-gray-200"
+    },
+    "technologiesUsedHeading": {
+      "text": "Technologies Used:",
+      "fontSize": "text-lg",
+      "color": "text-gray-200"
+    },
+    "officeLocationHeading": {
+      "text": "Office Location",
+      "fontSize": "text-lg",
+      "color": "text-gray-200"
+    },
+    "currentBadge": {
+      "text": "Current",
+      "bgColor": "bg-green-500/20",
+      "textColor": "text-green-400"
+    },
+    "googleMapButton": {
+      "showText": "Google Map",
+      "hideText": "Hide Map",
+      "bgColor": "bg-blue-500/20",
+      "textColor": "text-blue-400",
+      "hoverBg": "hover:bg-blue-500/30"
+    }
+  },
+  "projects_content": {
+    "pageTitle": {
+      "text": "My Projects",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-blue-400 via-cyan-400 to-blue-500",
+      "glow": false
+    },
+    "personalProjectsHeading": {
+      "text": "Personal Projects",
+      "fontSize": "text-3xl",
+      "color": "text-purple-400"
+    },
+    "groupProjectsHeading": {
+      "text": "Group Projects",
+      "fontSize": "text-3xl",
+      "color": "text-blue-400"
+    },
+    "personalProjects": [
+      {
+        "id": 1,
+        "name": "Stock Analysis Pro",
+        "description": "Django-based stock analysis web application integrating Python, MongoDB, and external APIs for real-time stock tracking and portfolio analytics.",
+        "technologies": [
+          "Django",
+          "Python",
+          "MongoDB",
+          "Plotly",
+          "HTML",
+          "CSS"
+        ],
+        "features": [
+          "Real-time stock tracking",
+          "Portfolio analytics",
+          "Interactive dashboard with Plotly",
+          "Financial data visualization"
+        ],
+        "github": "https://github.com/ratankumar03/stock-analysis-pro",
+        "image": "/assets/projects/stock-analysis.jpg"
+      },
+      {
+        "id": 2,
+        "name": "OpinionPulse",
+        "description": "Online Polling Web Application with full-featured polling system using Django, SQLite, and Bootstrap.",
+        "technologies": [
+          "Django",
+          "SQLite",
+          "Bootstrap",
+          "CSS"
+        ],
+        "features": [
+          "Poll creation and editing",
+          "Real-time vote tracking",
+          "Permission-based access",
+          "Dynamic result visualization",
+          "User authentication"
+        ],
+        "github": "https://github.com/ratankumar03/opinion-pulse",
+        "image": "/assets/projects/opinion-pulse.jpg"
+      },
+      {
+        "id": "gh-1103402269",
+        "name": "Code Merge Tool",
+        "description": "CodeMerge is a smart code comparison and merge tool built with Python, Django and a modern frontend. Upload two code files, visualise line-by-line differences, get insights on changes and generate a clean merged version ready to download or commit.",
+        "technologies": [
+          "HTML"
+        ],
+        "features": [
+          "Last updated: 2025-11-24"
+        ],
+        "github": "https://github.com/ratankumar03/code-merge-tool",
+        "image": "/assets/projects/github-default.jpg"
+      },
+      {
+        "id": "gh-1108678229",
+        "name": "Hmip 2026",
+        "description": "AI-Powered Location Tracking Platform",
+        "technologies": [
+          "Python"
+        ],
+        "features": [
+          "Last updated: 2025-12-02"
+        ],
+        "github": "https://github.com/ratankumar03/HMIP-2026",
+        "image": "/assets/projects/github-default.jpg"
+      },
+      {
+        "id": "gh-1123643104",
+        "name": "Jobmatchai",
+        "description": "AI-powered job matching platform with CV parsing, intelligent job search across 60+ verified portals, dual-mode AI chatbot, and comprehensive government & company job listings. Built with Django, MongoDB, and OpenAI API.",
+        "technologies": [
+          "Python"
+        ],
+        "features": [
+          "Last updated: 2025-12-27"
+        ],
+        "github": "https://github.com/ratankumar03/JobMatchAI",
+        "image": "/assets/projects/github-default.jpg"
+      }
+    ],
+    "groupProjects": [
+      {
+        "id": 1,
+        "name": "Intrusion Detection System",
+        "duration": "Jan 2024 – Jun 2024",
+        "description": "Machine Learning project developing an advanced intrusion detection system using unsupervised ML algorithms for real-time network security.",
+        "technologies": [
+          "Python",
+          "K-Means",
+          "DBSCAN",
+          "Scikit-learn",
+          "Pandas"
+        ],
+        "achievements": [
+          "Achieved 85% detection accuracy",
+          "Used unsupervised ML techniques (K-Means and DBSCAN)",
+          "Real-time network security monitoring"
+        ],
+        "github": "https://github.com/ratankumar03/intrusion-detection",
+        "image": "/assets/projects/intrusion-detection.jpg"
+      },
+      {
+        "id": 2,
+        "name": "Bank Fund Transfer System",
+        "duration": "Feb 2024 – May 2024",
+        "description": "Full-stack web development project: A secure bank fund transfer system developed using Django framework.",
+        "technologies": [
+          "Django",
+          "SQLite",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "achievements": [
+          "Built with Django and SQLite",
+          "Zero errors in testing",
+          "Stable data handling",
+          "Secure transaction processing"
+        ],
+        "github": "https://github.com/ratankumar03/bank-transfer",
+        "image": "/assets/projects/bank-transfer.jpg"
+      },
+      {
+        "id": 3,
+        "name": "Early Detection of Alzheimer's Disease",
+        "duration": "Jul 2023 – Nov 2023",
+        "description": "Machine Learning project using supervised learning techniques for early Alzheimer's disease detection.",
+        "technologies": [
+          "Python",
+          "Random Forest",
+          "SVM",
+          "SMOTE",
+          "Pandas"
+        ],
+        "achievements": [
+          "Processed 1,000+ records with 132 features",
+          "Achieved 87% accuracy using Random Forest and SVM",
+          "Used SMOTE for minority class oversampling",
+          "Improved model balance by 40%"
+        ],
+        "github": "https://github.com/ratankumar03/alzheimer-detection",
+        "image": "/assets/projects/alzheimer.jpg"
+      }
+    ]
+  },
+  "education_content": {
+    "pageTitle": {
+      "text": "Education",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-purple-400 via-pink-400 to-purple-600",
+      "glow": false,
+      "text3d": false
+    },
+    "sectionBackground": {
+      "className": "bg-gradient-to-b from-black via-purple-900/10 to-black"
+    },
+    "timeline": {
+      "gradientFrom": "from-purple-500",
+      "gradientTo": "to-blue-500"
+    },
+    "cardStyle": {
+      "accentClass": "border border-purple-500/30 hover-neon-purple",
+      "enable3d": false
+    },
+    "cardTitle": {
+      "fontSize": "text-xl",
+      "color": "text-white"
+    },
+    "cardSubTitle": {
+      "color": "text-purple-400"
+    }
+  },
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Full Stack Web Development with Django",
+      "issuer": "Ardent Computech Pvt. Ltd.",
+      "duration": "Feb 2024 – May 2024",
+      "description": "Comprehensive training in Django framework for full-stack development"
+    },
+    {
+      "id": 2,
+      "title": "Web Development Training",
+      "issuer": "Techinnovator Training",
+      "duration": "Apr 2022 – July 2022",
+      "description": "Training modules: HTML, CSS, Bootstrap, SQL and PHP",
+      "modules": [
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "SQL",
+        "PHP"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Information Technology Application",
+      "issuer": "Certification Authority",
+      "duration": "Apr 2017 – July 2017",
+      "description": "Fundamental IT skills and applications"
+    }
+  ],
+  "contact_content": {
+    "pageTitle": {
+      "text": "Get In Touch",
+      "fontSize": "text-4xl md:text-5xl",
+      "gradient": "from-purple-400 via-pink-400 to-purple-600",
+      "glow": false,
+      "text3d": false
+    },
+    "subTitle": {
+      "text": "Have a project in mind or want to collaborate? Feel free to reach out!",
+      "color": "text-gray-400",
+      "fontSize": "text-base md:text-lg"
+    },
+    "sectionBackground": {
+      "className": "bg-gradient-to-b from-black via-purple-900/10 to-black"
+    },
+    "infoCard": {
+      "accentClass": "hover-neon-purple",
+      "enable3d": false,
+      "labelColor": "text-gray-500",
+      "valueColor": "text-white",
+      "iconBg": "bg-purple-500/20",
+      "iconColor": "text-green-400"
+    },
+    "formCard": {
+      "accentClass": "hover-neon-green",
+      "enable3d": false
+    },
+    "button": {
+      "className": "glass border border-white/10 text-white"
+    },
+    "contactItems": [
+      {
+        "id": 1,
+        "label": "Email",
+        "value": "ratanmajhi1203@gmail.com",
+        "type": "email"
+      },
+      {
+        "id": 2,
+        "label": "Phone",
+        "value": "+91-7477431203",
+        "type": "phone"
+      },
+      {
+        "id": 3,
+        "label": "Location",
+        "value": "Purba Medinipur, West Bengal",
+        "type": "location"
+      }
+    ],
+    "formFields": [
+      {
+        "id": 1,
+        "name": "name",
+        "type": "text",
+        "label": "Your Name",
+        "placeholder": "Your Name",
+        "required": true
+      },
+      {
+        "id": 2,
+        "name": "email",
+        "type": "email",
+        "label": "Your Email",
+        "placeholder": "Your Email",
+        "required": true
+      },
+      {
+        "id": 3,
+        "name": "subject",
+        "type": "text",
+        "label": "Subject",
+        "placeholder": "Subject",
+        "required": false
+      },
+      {
+        "id": 4,
+        "name": "message",
+        "type": "textarea",
+        "label": "Your Message",
+        "placeholder": "Your Message",
+        "required": true,
+        "rows": 5
+      }
+    ]
+  }
+}
