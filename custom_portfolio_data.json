@@ -221,7 +221,15 @@
       "heading": "Get In Touch",
       "headingColor": "text-blue-400",
       "headingSize": "text-2xl",
-      "cardEffect": "hover-neon-blue"
+      "cardEffect": "hover-neon-blue",
+      "data": {
+        "emailLabel": "Email",
+        "email": "ratanmajhi1203@gmail.com",
+        "phoneLabel": "Phone",
+        "phone": "+91-7477431203",
+        "locationLabel": "Location",
+        "location": "West Bengal, India"
+      }
     },
     "resume": {
       "heading": "My Resume",
@@ -230,7 +238,7 @@
       "description": "Download my professional resume to learn more about my skills, experience, and achievements.",
       "downloadButtonText": "Download Resume",
       "viewButtonText": "View Resume",
-      "resumeUrl": "/assets/resume_cv/Ratan Kumar Majhi(Resume).pdf",
+      "resumeUrl": "/assets/resume_cv/resume_20260103_114410.pdf",
       "cardEffect": "hover-neon-purple"
     },
     "findMeHere": {
@@ -248,7 +256,31 @@
       "gradient": "from-purple-400 via-pink-400 to-purple-600",
       "glow": false
     },
-    "experiences": [],
+    "experiences": [
+      {
+        "id": 1,
+        "company": "Content Catalyst LLP",
+        "location": "Kolkata, India",
+        "position": "Technical Academic Researcher",
+        "employment_type": "Full-time",
+        "start_date": "Sep 2024",
+        "end_date": "Present",
+        "is_current": true,
+        "responsibilities": [
+          "Worked with Python, SQL, NoSQL to clean, process, and analyze datasets.",
+          "Utilized ML and AI libraries (such as Pandas, NumPy, Scikit-learn, and TensorFlow) for predictive modeling and data visualization."
+        ],
+        "technologies": [
+          "Python",
+          "SQL",
+          "NoSQL",
+          "Pandas",
+          "NumPy",
+          "Scikit-learn",
+          "TensorFlow"
+        ]
+      }
+    ],
     "keyResponsibilitiesHeading": {
       "text": "Key Responsibilities:",
       "fontSize": "text-lg",
